@@ -1,0 +1,182 @@
+{
+  "schedules": [
+    {
+      "date": "2026-02-04",
+      "doctors": [
+        {
+          "id": "cordelia-chan",
+          "name": "Dr Cordelia Chan",
+          "role": "Consultant Eye Surgeon",
+          "availableSlots": {
+            "morning": ["08:00 AM", "08:30 AM", "09:00 AM", "09:30 AM", "10:00 AM"],
+            "early": ["12:00 PM", "12:30 PM", "01:00 PM", "01:30 PM"],
+            "late": ["02:30 PM", "03:00 PM", "03:30 PM", "04:00 PM"],
+            "evening": ["05:00 PM", "05:30 PM", "06:00 PM"]
+          }
+        },
+        {
+          "id": "tsiang-ung",
+          "name": "Dr Tsiang Ung",
+          "role": "Consultant Ophthalmologist & Cataract Surgeon",
+          "availableSlots": {
+            "morning": ["08:30 AM", "09:00 AM", "09:30 AM", "10:00 AM", "10:30 AM"],
+            "early": ["12:30 PM", "01:00 PM", "01:30 PM", "02:00 PM"],
+            "late": ["02:30 PM", "03:00 PM", "04:00 PM", "04:30 PM"],
+            "evening": ["05:00 PM", "06:00 PM", "06:30 PM"]
+          }
+        },
+        {
+          "id": "umi-kalthum",
+          "name": "Dr Umi Kalthum binti Md Noh",
+          "role": "Consultant Ophthalmologist",
+          "availableSlots": {
+            "morning": ["09:00 AM", "09:30 AM", "10:00 AM", "10:30 AM", "11:00 AM"],
+            "early": ["12:00 PM", "01:00 PM", "01:30 PM"],
+            "late": ["03:00 PM", "03:30 PM", "04:00 PM"],
+            "evening": ["05:30 PM", "06:00 PM"]
+          }
+        },
+        {
+          "id": "chako-sam",
+          "name": "Dr Chako Sam",
+          "role": "Consultant Ophthalmologist",
+          "availableSlots": {
+            "morning": ["08:00 AM", "09:00 AM", "10:00 AM"],
+            "early": ["12:00 PM", "12:30 PM", "01:00 PM", "02:00 PM"],
+            "late": ["02:30 PM", "03:30 PM", "04:30 PM"],
+            "evening": ["05:00 PM", "06:30 PM", "07:00 PM"]
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-02-05",
+      "doctors": [
+        {
+          "id": "cordelia-chan",
+          "name": "Dr Cordelia Chan",
+          "role": "Consultant Eye Surgeon",
+          "availableSlots": {
+            "morning": ["08:00 AM", "09:00 AM", "10:00 AM"],
+            "early": ["12:30 PM", "01:00 PM", "01:30 PM"],
+            "late": ["03:00 PM", "04:00 PM"],
+            "evening": ["05:00 PM", "06:00 PM"]
+          }
+        },
+        {
+          "id": "tsiang-ung",
+          "name": "Dr Tsiang Ung",
+          "role": "Consultant Ophthalmologist & Cataract Surgeon",
+          "availableSlots": {
+            "morning": ["08:30 AM", "09:30 AM", "10:00 AM", "10:30 AM"],
+            "early": ["12:00 PM", "01:00 PM", "02:00 PM"],
+            "late": ["02:30 PM", "03:30 PM", "04:30 PM"],
+            "evening": ["06:00 PM", "06:30 PM"]
+          }
+        },
+        {
+          "id": "lala-nadal",
+          "name": "Dr Lala Nadal",
+          "role": "Eye Specialist",
+          "availableSlots": {
+            "morning": ["09:00 AM", "10:00 AM", "11:00 AM"],
+            "early": ["12:00 PM", "01:00 PM"],
+            "late": ["03:00 PM", "04:00 PM"],
+            "evening": ["05:00 PM", "05:30 PM", "06:00 PM"]
+          }
+        },
+        {
+          "id": "sarah-jones",
+          "name": "Dr Sarah Jones",
+          "role": "Consultant Ophthalmologist",
+          "availableSlots": {
+            "morning": ["08:00 AM", "08:30 AM", "09:00 AM", "10:30 AM"],
+            "early": ["12:30 PM", "01:30 PM", "02:00 PM"],
+            "late": ["02:30 PM", "03:00 PM", "04:00 PM"],
+            "evening": ["05:30 PM", "06:30 PM"]
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-02-06",
+      "doctors": [
+        {
+          "id": "umi-kalthum",
+          "name": "Dr Umi Kalthum binti Md Noh",
+          "role": "Consultant Ophthalmologist",
+          "availableSlots": {
+            "morning": ["08:00 AM", "09:00 AM", "10:00 AM", "11:00 AM"],
+            "early": ["12:00 PM", "01:00 PM", "02:00 PM"],
+            "late": ["02:30 PM", "03:00 PM", "03:30 PM", "04:00 PM"],
+            "evening": ["05:00 PM", "06:00 PM"]
+          }
+        },
+        {
+          "id": "chako-sam",
+          "name": "Dr Chako Sam",
+          "role": "Consultant Ophthalmologist",
+          "availableSlots": {
+            "morning": ["08:30 AM", "09:30 AM", "10:00 AM"],
+            "early": ["12:30 PM", "01:00 PM", "01:30 PM"],
+            "late": ["03:00 PM", "04:00 PM", "04:30 PM"],
+            "evening": ["05:30 PM", "06:00 PM", "07:00 PM"]
+          }
+        },
+        {
+          "id": "lala-nadal",
+          "name": "Dr Lala Nadal",
+          "role": "Eye Specialist",
+          "availableSlots": {
+            "morning": ["09:00 AM", "10:00 AM"],
+            "early": ["01:00 PM", "02:00 PM"],
+            "late": ["03:00 PM", "03:30 PM"],
+            "evening": ["05:00 PM", "06:30 PM"]
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-02-07",
+      "doctors": []
+    },
+    {
+      "date": "default",
+      "doctors": [
+        {
+          "id": "cordelia-chan",
+          "name": "Dr Cordelia Chan",
+          "role": "Consultant Eye Surgeon",
+          "availableSlots": {
+            "morning": ["08:00 AM", "08:30 AM", "09:00 AM", "09:30 AM"],
+            "early": ["12:00 PM", "12:30 PM", "01:00 PM"],
+            "late": ["02:30 PM", "03:00 PM", "03:30 PM"],
+            "evening": ["05:00 PM", "05:30 PM"]
+          }
+        },
+        {
+          "id": "tsiang-ung",
+          "name": "Dr Tsiang Ung",
+          "role": "Consultant Ophthalmologist & Cataract Surgeon",
+          "availableSlots": {
+            "morning": ["08:30 AM", "09:00 AM", "10:00 AM"],
+            "early": ["12:00 PM", "01:00 PM", "01:30 PM"],
+            "late": ["02:30 PM", "03:30 PM", "04:00 PM"],
+            "evening": ["05:00 PM", "06:00 PM"]
+          }
+        },
+        {
+          "id": "umi-kalthum",
+          "name": "Dr Umi Kalthum binti Md Noh",
+          "role": "Consultant Ophthalmologist",
+          "availableSlots": {
+            "morning": ["09:00 AM", "10:00 AM", "10:30 AM"],
+            "early": ["12:30 PM", "01:00 PM", "02:00 PM"],
+            "late": ["03:00 PM", "04:00 PM"],
+            "evening": ["05:30 PM", "06:00 PM"]
+          }
+        }
+      ]
+    }
+  ]
+}
